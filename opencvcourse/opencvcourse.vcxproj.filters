@@ -45,7 +45,7 @@
     <Media Include="src\Resources\test_video.mp4" />
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="src\chapter6.cpp">
+    <ClCompile Include="src\chapter7.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
