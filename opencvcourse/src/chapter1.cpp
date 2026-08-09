@@ -3,6 +3,9 @@
 #include<opencv2/imgproc.hpp>
 #include<iostream>
 using namespace cv;
+//image video and webcam
+
+
 //image
 //int main() {
 //	std::string path = "src/Resources/test.png";
