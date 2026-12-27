@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="OpenCV Learning">
+<title>OpenCV Learning — Chapter-by-chapter computer-vision exercises</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#0a0e1a"/><stop offset="1" stop-color="#121a30"/>
+</linearGradient>
+<pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+<path d="M64 0H0V64" fill="none" stroke="#ffffff" stroke-opacity=".05"/>
+</pattern>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5">
+<stop offset="0" stop-color="#50c878" stop-opacity=".32"/><stop offset="1" stop-color="#50c878" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="1280" height="640" fill="url(#bg)"/>
+<rect width="1280" height="640" fill="url(#grid)"/>
+<circle cx="1170" cy="80" r="360" fill="url(#glow)"/>
+<circle cx="1170" cy="80" r="230" fill="none" stroke="#50c878" stroke-opacity=".35" stroke-width="2"/>
+<rect x="770" y="160" width="420" height="320" rx="18" fill="none" stroke="#50c878" stroke-width="5"/>
+<path d="M840 160 L770 160 L770 230" fill="none" stroke="#ffffff" stroke-width="8"/>
+<path d="M1120 160 L1190 160 L1190 230" fill="none" stroke="#ffffff" stroke-width="8"/>
+<path d="M840 480 L770 480 L770 410" fill="none" stroke="#ffffff" stroke-width="8"/>
+<path d="M1120 480 L1190 480 L1190 410" fill="none" stroke="#ffffff" stroke-width="8"/>
+<circle cx="980" cy="320" r="70" fill="none" stroke="#50c878" stroke-width="4"/><circle cx="980" cy="320" r="25" fill="#50c878"/>
+<line x1="770" y1="360" x2="1190" y2="360" stroke="#50c878" stroke-opacity=".65" stroke-width="3"/>
+<rect x="70" y="84" width="260" height="44" rx="22" fill="#50c878"/>
+<text x="200" y="107" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="1" fill="#0a0e1a" text-anchor="middle" dominant-baseline="central">USMANJ-GRAPHICS</text>
+<text x="70" y="248" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="76" font-weight="800" fill="#ffffff">OpenCV Learning</text>
+<text x="70" y="330" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" fill="#c8d6eb">Chapter-by-chapter computer-vision</text>
+<text x="70" y="376" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" fill="#c8d6eb">exercises</text>
+<line x1="70" y1="428" x2="300" y2="428" stroke="#50c878" stroke-width="5"/>
+<text x="70" y="552" font-family="Consolas, 'Courier New', monospace" font-size="25" fill="#50c878">C++ · OpenCV</text>
+<text x="70" y="592" font-family="Consolas, 'Courier New', monospace" font-size="21" fill="#8c9bb4">github.com/UsmanJ-Graphics/opencvlearning</text>
+</svg>
